@@ -3,4 +3,4 @@ A collection of npm packages that provide useful extensions for the JavaScript v
 ## Overview
 Bot Builder Toybox provides the following packages:
 
-- [botbuilder-toybox-dialogs](#Dialogs) - Adds a simple dialog based system for managing a bots conversations.
+- [botbuilder-toybox-dialogs](Dialogs) - Adds a simple dialog based system for managing a bots conversations.
