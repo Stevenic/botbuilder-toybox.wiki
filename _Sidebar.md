@@ -3,6 +3,7 @@
 ## Bot Builder Toybox
 - [Home](Home)
 - [Building](Building)
+- [Installing](https://github.com/Stevenic/botbuilder-toybox/blob/master/docs/README.md)
 
 ### Packages
 - [Dialogs](Dialogs)
