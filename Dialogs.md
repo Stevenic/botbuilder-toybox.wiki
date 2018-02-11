@@ -2,6 +2,7 @@ This package adds a simple dialog based system for managing a bots conversations
 
 - [Getting Started](#getting-started)
 - [Reference Docs](https://github.com/Stevenic/botbuilder-toybox/blob/master/docs/botbuilder-toybox-dialogs/README.md)
+- [Samples](https://github.com/Stevenic/botbuilder-toybox/tree/master/samples)
 
 ## Getting Started
 First follow the [getting started guide](https://github.com/Microsoft/botbuilder-js/wiki#getting-started) for creating a v4 bot using the Bot Builder SDK. Next add the @preview version of the dialogs package to your project:
