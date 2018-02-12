@@ -57,7 +57,7 @@ const bot = new Bot(adapter)
     });
 ```
 
-This logic attempts to first call the active dialog, if there is one. After that runs, if it sees that nothing replied to the user it will start the bots "echo" dialog.  In practice you would probably just want to reply with "I didn't understand" or something here but this works ok for our simple echobot.  Take a look at the onReceive() implementation of the [alarmbot sample](https://github.com/Stevenic/botbuilder-toybox/blob/master/samples/dialogs/alarmbot-ts/src/app.ts) for a more typical implementation pattern.
+This logic attempts to first call the active dialog, if there is one. After that runs, if it sees that nothing replied to the user it will start the bots "echo" dialog.  In practice you would probably just want to reply with "I didn't understand" or something here but this works ok for our simple echobot.  Take a look at the onReceive() implementation of the [alarmbot sample](https://github.com/Stevenic/botbuilder-toybox/blob/master/samples/dialogs/alarmbot-es6/app.js) for a more typical implementation pattern.
 
 Now run your bot and test it with the [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator/releases) and you should get the same result as before you add dialogs.
 
