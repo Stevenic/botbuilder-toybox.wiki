@@ -7,6 +7,7 @@
 
 ### Packages
 - [Dialogs](Dialogs)
+- [Middleware](Middleware)
 
 ### News
 - [Releases](https://github.com/Stevenic/botbuilder-toybox/releases)
