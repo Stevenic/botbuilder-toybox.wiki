@@ -8,6 +8,7 @@
 ### Packages
 - [Dialogs](Dialogs)
 - [Middleware](Middleware)
+- [Prompts](Prompts)
 
 ### News
 - [Releases](https://github.com/Stevenic/botbuilder-toybox/releases)
