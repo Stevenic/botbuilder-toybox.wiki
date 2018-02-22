@@ -5,4 +5,5 @@ Bot Builder Toybox provides the following packages:
 
 - [botbuilder-toybox-dialogs](Dialogs) - Adds a simple dialog based system for managing a bots conversations.
 - [botbuilder-toybox-middleware](Middleware) - A collection of useful middleware for your bot.
+- [botbuilder-toybox-prompts](Prompts) - A lightweight prompt system for asking the user questions.
 
