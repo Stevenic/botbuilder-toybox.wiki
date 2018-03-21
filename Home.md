@@ -3,7 +3,11 @@ A collection of npm packages that provide useful extensions for the JavaScript v
 ## Overview
 Bot Builder Toybox provides the following packages:
 
-- [botbuilder-toybox-dialogs](Dialogs) - Adds a simple dialog based system for managing a bots conversations.
 - [botbuilder-toybox-middleware](Middleware) - A collection of useful middleware for your bot.
-- [botbuilder-toybox-prompts](Prompts) - A lightweight prompt system for asking the user questions.
+
+## Deprecated
+The following packages are deprecated as there are better alternative libraries elsewhere.
+ 
+- **botbuilder-toybox-dialogs** - A simple dialog system for replaced by [botbuilder-dialogs](https://github.com/Microsoft/botbuilder-js/tree/master/libraries/botbuilder-dialogs).
+- **botbuilder-toybox-prompts** - A lightweight prompt system replaced by [botbuilder-prompts](https://github.com/Microsoft/botbuilder-js/tree/master/libraries/botbuilder-prompts).
 
